@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   PORTFOLIO — Nihal Singh Tomar | script.js
+   PORTFOLIO — Suniti Paliwal | script.js
    Handles: Custom cursor, Typewriter, Particles.js, AOS,
             Navbar, Skill animations, Filtering, Timeline,
             Counter, Contact form, Theme toggle, Back-to-top
@@ -86,11 +86,11 @@ function initTyped() {
   if (!el) return;
 
   const roles = [
-    "Web Developer",
-    "Coder",
+    "Full Stack Developer",
     "MERN Stack Developer",
-    "React Native Developer",
-    "Frontend Developer",
+    "Blockchain Developer",
+    "Next.js Developer",
+    "Problem Solver",
   ];
 
   const TYPE_SPEED_MIN  = 80;   // ms per character (minimum)
